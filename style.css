@@ -1,0 +1,14 @@
+input:focus {
+    outline: none;
+}
+
+button {
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input {
+    width: 67%;
+    padding: 12px;
+    border-radius: 20px;
+}
